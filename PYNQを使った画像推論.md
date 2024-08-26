@@ -55,11 +55,32 @@ ubuntu@kria:~$
 sudo ifconfig eth0 192.168.1.100 netmask 255.255.255.0 up
 ```
 
-MobaXtermにペーストします。
+このコマンドで、IPアドレスを192.168.1.100に設定しています。  
+
+MobaXtermにペーストします。黒い画面の辺りで右クリックしてください。
 
 
-次に、ブラウザで作業します。PYNQを動かすにはJupyter notebookを使います。
+（画像）  
+
+このようになるので、「Enter」ボタンを押してください。  
+`[sudo] password for ubuntu:`と表示されたら、`dlabxnics`と入力してください。  
+
+この後はJupyter notebookという、ブラウザで動くツールを使います。
 Google Chromeを開きます。以下のアイコンをクリックしてください。  
 
 「ユーザー1」をクリックしてください。
 
+Chromeの画面が開いたら、アドレスを入れるところにIPアドレスを入力します。  
+
+```bash
+192.168.1.100
+```
+
+以下のような画面が表示されます。  
+
+（画像）
+
+Password欄（赤い四角）に
+```bash
+xilinx
+```
