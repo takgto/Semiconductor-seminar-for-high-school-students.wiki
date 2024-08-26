@@ -26,7 +26,7 @@ MobaXtermに文字が表示されるのでキーボード等に触らずに待�
 kria login: 
 ```
 と表示されたら、ログインIDとパスワードを入力します。  
-![image](https://github.com/user-attachments/assets/f62325e2-1cc2-4ba9-b446-6f64322e40f0)このアイコンをクリックするとコピーできるので利用してください。  
+コピーアンドペーストはできません。    
 
 ログインID  
 ```bash
