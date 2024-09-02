@@ -57,7 +57,7 @@ MobaXtermにペーストします。黒い画面の辺りで右クリックし�
 
 （画像）  
 
-このようになるので、「Enter」ボタンを押してください。  
+このようになるので、Enterを押してください。  
 `[sudo] password for ubuntu:`と表示されたら、
 ```bash
 dlab
