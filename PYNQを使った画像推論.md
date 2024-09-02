@@ -3,7 +3,7 @@
 
 KV260とPC、カメラを画像のように接続します。この時、電源はまだ接続しないでください。  
 
-![20240902_155107](https://github.com/user-attachments/assets/35eaa8cd-4cd7-4cec-b0ca-cbc111518160)  
+![20240902_155107_1](https://github.com/user-attachments/assets/b755def4-d8a2-4e55-b3ee-5448ccf197f8)  
 
 PCでMpbaXtermを起動します。  
 以下のようなアイコンをダブルクリックしてください。画面下のバーに並んでいなければ、  この（スタートメニュー）アイコンをクリックして探してください。  
