@@ -1,4 +1,4 @@
-KV260とPC、カメラを画像のように接続します。この時、電源はまだ接続しないでください。  
+まず、KV260とPC、カメラを画像のように接続します。この時、電源はまだ接続しないでください。  
 
 ![image](https://github.com/user-attachments/assets/c5284ea2-15c8-40d0-a899-59ba96eafd55)  
 
