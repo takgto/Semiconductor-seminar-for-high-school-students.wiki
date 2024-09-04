@@ -58,7 +58,7 @@ sudo ifconfig eth0 192.168.1.100 netmask 255.255.255.0 up
 
 MobaXtermにペーストします。黒いところで右クリックしてください。  
 Enterを押してください。  
-`[sudo] password for ubuntu:`と表示されたら、先程のパスワードを入力します。
+もし`[sudo] password for ubuntu:`と表示されたら、先程のパスワードを入力します。
 ```bash
 dlab
 ```
