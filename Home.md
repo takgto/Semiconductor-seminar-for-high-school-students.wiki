@@ -19,7 +19,7 @@ PCでMpbaXtermを起動します。
 
 以下のような画面が開くので、「Serial」アイコンをクリックします。  
 
-![スクリーンショット 2024-09-02 175326](https://github.com/user-attachments/assets/b062d17f-1987-496a-a4e8-66fee4a7b9d0)
+![image](https://github.com/user-attachments/assets/40e3b2c5-6bec-4356-83bd-198f49cfaf92)
 
 以下のような画面に変わります。  
 
