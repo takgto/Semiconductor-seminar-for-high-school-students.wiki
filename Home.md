@@ -96,11 +96,11 @@ xilinx
 
 `pynq-dpu`をクリックします。すると、この画面になります。  
 
-![スクリーンショット 2024-09-04 134423](https://github.com/user-attachments/assets/32102491-5a14-4450-b75c-931d29f47ec0)
+![スクリーンショット 2024-09-04 134457](https://github.com/user-attachments/assets/f8c9c4f0-b1e1-4d51-81a1-9f2b429cfb3c)
 
 `dpu_yolov3_camera.ipynb`をクリックします。この画面が開きます。  
 
-![スクリーンショット 2024-09-04 134457](https://github.com/user-attachments/assets/f8c9c4f0-b1e1-4d51-81a1-9f2b429cfb3c)
+![スクリーンショット 2024-09-04 134515](https://github.com/user-attachments/assets/14d8f205-b32b-40d1-b30d-6cb99bd4f060)
 
 灰色の背景（赤い四角）にPythonという言語でソースコードが書いてあります。これをセルと呼びます。  
 それ以外の文章はソースコードの説明が書いてあります。  
