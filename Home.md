@@ -72,7 +72,7 @@ dlabxnics
 
 この後はJupyter notebookという、ブラウザで動くツールを使います。
 Google Chromeを開きます。  
-![GoogleChrome](https://github.com/user-attachments/assets/b3a5520d-68e1-4483-80c9-64798590ccc9)
+![GoogleChrome_2](https://github.com/user-attachments/assets/677af5d8-c787-4c86-93e4-61cd2c9c1745)  
 デスクトップかスタートメニューかタスクバーにあるアイコンをクリックしてください。  
 Chromeの画面が開いたら、アドレスを入れるところにIPアドレスを入力します。  
 
