@@ -71,7 +71,9 @@ dlabxnics
 と入力してください。コピーアンドペーストはできません。画面には表示されません。  
 
 この後はJupyter notebookという、ブラウザで動くツールを使います。
-Google Chrome![スクリーンショット 2024-09-04 113632](https://github.com/user-attachments/assets/4843c230-122b-45bc-8f86-e12f3f7b5203)を開きます。デスクトップかスタートメニューかタスクバーにあるアイコンをクリックしてください。  
+Google Chromeを開きます。  
+![GoogleChrome](https://github.com/user-attachments/assets/b3a5520d-68e1-4483-80c9-64798590ccc9)
+デスクトップかスタートメニューかタスクバーにあるアイコンをクリックしてください。  
 Chromeの画面が開いたら、アドレスを入れるところにIPアドレスを入力します。  
 
 ![image](https://github.com/user-attachments/assets/a05fbbc3-e018-4060-8b19-10b0456cbe41)
