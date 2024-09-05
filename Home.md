@@ -25,8 +25,8 @@ PCでMpbaXtermを起動します。
 
 ![スクリーンショット 2024-09-02 175354](https://github.com/user-attachments/assets/32c46ad2-6eb7-484b-9189-15f99ea85938)
 
-「Choose at session start」（赤い四角）の右の下向き矢印をクリックすると選択肢が表示されます。基板によって異なります。COM4もしくはCOM7など、2つ見えているうちの小さいほうの番号のポートを選びます。  
-「Speed (bps)」（青い四角）は115200bpsを選んでください。  
+「Choose at session start」の右の下向き矢印をクリックすると選択肢が表示されます。基板によって異なります。COM4もしくはCOM7など、2つ見えているうちの小さいほうの番号のポートを選びます。  
+「Speed (bps)」は115200bpsを選んでください。  
 
 ![スクリーンショット 2024-09-02 175443](https://github.com/user-attachments/assets/05272a3b-e94c-44d6-8f9b-c61db80c7be0)
 
