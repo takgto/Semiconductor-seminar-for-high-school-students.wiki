@@ -92,15 +92,15 @@ xilinx
 ```
 「Log in」ボタンをクリックすると、この画面になります。  
 
-![スクリーンショット 2024-09-04 114309](https://github.com/user-attachments/assets/12063921-61e5-4131-a4c0-4fcfb1b5b373)
+![image](https://github.com/user-attachments/assets/7bd9931a-10c3-4be4-8d54-22b6378074f6)
 
 `pynq-dpu`をクリックします。すると、この画面になります。  
 
-![スクリーンショット 2024-09-04 134457](https://github.com/user-attachments/assets/f8c9c4f0-b1e1-4d51-81a1-9f2b429cfb3c)
+![image](https://github.com/user-attachments/assets/19e98c7d-fa76-41e5-87e8-2ff05183a510)
 
 `dpu_yolov3_camera.ipynb`をクリックします。この画面が開きます。  
 
-![スクリーンショット 2024-09-04 134515](https://github.com/user-attachments/assets/14d8f205-b32b-40d1-b30d-6cb99bd4f060)
+![スクリーンショット 2024-09-04 134515](https://github.com/user-attachments/assets/631c886b-c383-4026-b993-224e9674eca8)
 
 灰色の背景（赤い四角）にPythonという言語でソースコードが書いてあります。これをセルと呼びます。  
 それ以外の文章はソースコードの説明が書いてあります。  
