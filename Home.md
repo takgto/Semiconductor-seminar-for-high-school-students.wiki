@@ -84,7 +84,7 @@ Chromeの画面が開いたら、アドレスを入れるところにIPアドレ
 
 以下のような画面が表示されます。  
 
-![スクリーンショット 2024-09-04 114127](https://github.com/user-attachments/assets/489da750-617c-476f-b6fe-b6e1269c1d73)
+![image](https://github.com/user-attachments/assets/d87e022b-a500-42ed-b240-8f8370c5b4f0)
 
 Password欄に以下のパスワードを入力します。コピーアンドペーストが使えます。  
 ```bash
