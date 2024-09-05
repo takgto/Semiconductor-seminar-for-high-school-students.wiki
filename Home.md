@@ -15,7 +15,7 @@ PCでMpbaXtermを起動します。
 
 ![スクリーンショット 2024-09-02 172245](https://github.com/user-attachments/assets/eee8fd55-6a83-4be1-9f3e-b9203515d51c)
 
-右上にある「Session」アイコンをクリックします。  
+左上にある「Session」アイコンをクリックします。  
 
 以下のような画面が開くので、「Serial」アイコンをクリックします。  
 
