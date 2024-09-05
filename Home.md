@@ -13,25 +13,30 @@ PCでMpbaXtermを起動します。
 
 次のような画面が開きます。  
 
-（画像）  
+![スクリーンショット 2024-09-02 172245](https://github.com/user-attachments/assets/eee8fd55-6a83-4be1-9f3e-b9203515d51c)
 
 右上にある「Session」アイコンをクリックします。  
 
 以下のような画面が開くので、「Serial」アイコンをクリックします。  
 
-（画像）  
+![スクリーンショット 2024-09-02 175326](https://github.com/user-attachments/assets/b062d17f-1987-496a-a4e8-66fee4a7b9d0)
 
 以下のような画面に変わります。  
 
-（画像）  
+![スクリーンショット 2024-09-02 175354](https://github.com/user-attachments/assets/32c46ad2-6eb7-484b-9189-15f99ea85938)
 
 「Choose at session start」（赤い四角）の右の下向き矢印をクリックすると選択肢が表示されます。基板によって異なります。COM4もしくはCOM7など、2つ見えているうちの小さいほうの番号のポートを選びます。  
-「Speed (bps)」（青い四角）は115200bpsを選んでください。
+「Speed (bps)」（青い四角）は115200bpsを選んでください。  
+
+![スクリーンショット 2024-09-02 175443](https://github.com/user-attachments/assets/05272a3b-e94c-44d6-8f9b-c61db80c7be0)
 
 基板に電源を接続します。  
 MobaXtermに文字が表示されるのでキーボード等に触らずに待ちます。１分くらいかかります。
 `kria login: `
 と表示されたら、ログインIDとパスワードを入力します。  
+
+![スクリーンショット 2024-09-04 111500](https://github.com/user-attachments/assets/a3935d55-2316-4308-977d-e30c2c5962d5)
+
 コピーアンドペーストはできないので間違えないように打ち込んでください。  
 
 ログインID  
@@ -66,10 +71,10 @@ dlabxnics
 と入力してください。コピーアンドペーストはできません。画面には表示されません。  
 
 この後はJupyter notebookという、ブラウザで動くツールを使います。
-Google Chrome（アイコン）を開きます。デスクトップかスタートメニューかタスクバーにあるアイコンをクリックしてください。  
+Google Chrome![スクリーンショット 2024-09-04 113632](https://github.com/user-attachments/assets/b376c751-e1e4-4567-84c4-e65e90a52397)を開きます。デスクトップかスタートメニューかタスクバーにあるアイコンをクリックしてください。  
 Chromeの画面が開いたら、アドレスを入れるところにIPアドレスを入力します。  
 
-（画像）
+![image](https://github.com/user-attachments/assets/a05fbbc3-e018-4060-8b19-10b0456cbe41)
 
 ```bash
 192.168.1.100
@@ -77,23 +82,23 @@ Chromeの画面が開いたら、アドレスを入れるところにIPアドレ
 
 以下のような画面が表示されます。  
 
-（画像）
+![スクリーンショット 2024-09-04 114127](https://github.com/user-attachments/assets/489da750-617c-476f-b6fe-b6e1269c1d73)
 
-Password欄（赤い四角）に以下のパスワードを入力します。コピーアンドペーストが使えます。  
+Password欄に以下のパスワードを入力します。コピーアンドペーストが使えます。  
 ```bash
 xilinx
 ```
 「Log in」ボタンをクリックすると、この画面になります。  
 
-（画像）  
+![スクリーンショット 2024-09-04 114309](https://github.com/user-attachments/assets/12063921-61e5-4131-a4c0-4fcfb1b5b373)
 
 `pynq-dpu`をクリックします。すると、この画面になります。  
 
-（画像）  
+![スクリーンショット 2024-09-04 134423](https://github.com/user-attachments/assets/32102491-5a14-4450-b75c-931d29f47ec0)
 
 `dpu_yolov3_camera.ipynb`をクリックします。この画面が開きます。  
 
-（画像）  
+![スクリーンショット 2024-09-04 134457](https://github.com/user-attachments/assets/f8c9c4f0-b1e1-4d51-81a1-9f2b429cfb3c)
 
 灰色の背景（赤い四角）にPythonという言語でソースコードが書いてあります。これをセルと呼びます。  
 それ以外の文章はソースコードの説明が書いてあります。  
