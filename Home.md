@@ -102,21 +102,18 @@ xilinx
 ![スクリーンショット 2024-09-04 134515](https://github.com/user-attachments/assets/631c886b-c383-4026-b993-224e9674eca8)
 
 灰色の背景（赤い矢印）にPythonという言語でソースコードが書いてあります。これをセルと呼びます。  
-![image](https://github.com/user-attachments/assets/66cbd196-b280-4be6-aa89-d6cc9d7ef6de)
+![image](https://github.com/user-attachments/assets/5c67a11d-5657-4085-9c27-52860cf27556)
 それ以外の文章はソースコードの説明が書いてあります。  
 セルをクリックすると枠が付きます。  
-
-![スクリーンショット 2024-09-04 144813](https://github.com/user-attachments/assets/c7af2b6b-4b7c-413b-bf49-4196601a0c40)  
+![スクリーンショット 2024-09-06 163523](https://github.com/user-attachments/assets/d77d694b-8888-4c38-bb57-14dc21ed5344)
 
 セルに枠が付いている状態で、Shiftを押しながらEnterボタンを押します。そのセルのソースコードが実行されます。枠は次のセルに移動しています。  
 実行中は`In[ ]`のところが`In[*]`という表示になります。  
-
-![スクリーンショット 2024-09-04 144828](https://github.com/user-attachments/assets/a7a00616-64d1-4c90-8d4f-11051790026a)
+![スクリーンショット 2024-09-06 165505](https://github.com/user-attachments/assets/a5287e5a-4f24-4049-b33f-053811027cc3)
 
 `In[*]`の間はキーボードやマウスやFPGAボードに触らずに待ってください。  
 実行が完了すると`In[*]`が`In[1]`になります。  
-
-![スクリーンショット 2024-09-04 144752_2](https://github.com/user-attachments/assets/3cf0600f-476b-42fc-8bd0-c9e4c4428ac9)  
+![スクリーンショット 2024-09-06 165730](https://github.com/user-attachments/assets/95b3efdb-3226-48f5-a8d7-46217721e945)
 
 `In[*]`が`In[1]`になってから、次のソースコードを実行します。必ず`In[*]`が数字になるまで待ってから次のソースコードを実行してください。  
 
