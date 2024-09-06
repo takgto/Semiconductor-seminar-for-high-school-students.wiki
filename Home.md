@@ -64,11 +64,11 @@ sudo ifconfig eth0 192.168.1.100 netmask 255.255.255.0 up
 
 MobaXtermにペーストします。黒いところで右クリックしてください。  
 Enterを押してください。  
-`[sudo] password for ubuntu:`と表示されたら、先程のパスワードを入力します。
+`[sudo] password for ubuntu:`と表示されたら、先程のパスワードを入力します。コピーアンドペーストはできません。また、画面には表示されませんのでご注意ください。  
 ```bash
 dlabxnics
 ```
-と入力してください。コピーアンドペーストはできません。画面には表示されません。  
+と入力してください。  
 
 この後はJupyter notebookという、ブラウザで動くツールを使います。
 Google Chromeを開きます。  
