@@ -13,7 +13,7 @@ PCでMpbaXtermを起動します。
 
 次のような画面が開きます。  
 
-![スクリーンショット 2024-09-02 172245](https://github.com/user-attachments/assets/eee8fd55-6a83-4be1-9f3e-b9203515d51c)
+![image](https://github.com/user-attachments/assets/6712c2bb-d131-4b2d-968f-bae79bb6b7e1)
 
 左上にある「Session」アイコンをクリックします。  
 
