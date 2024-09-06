@@ -55,7 +55,7 @@ Enterを押します。
 `ubuntu@kria:~$`  
 もしこれが表示されなければログインIDまたはパスワードが間違っています。  
 
-ここで、IPアドレスを設定します。IPアドレスとは、インターネットでアクセスするための住所です。  
+ログインできたら、IPアドレスを設定します。IPアドレスとは、インターネットでアクセスするための住所です。  
 以下の文字列を入力します。ここはコピーアンドペーストできます。![image](https://github.com/user-attachments/assets/f62325e2-1cc2-4ba9-b446-6f64322e40f0)をクリックしてコピーしてください。  
 
 ```bash
@@ -71,10 +71,9 @@ dlabxnics
 と入力してください。  
 
 この後はJupyter notebookという、ブラウザで動くツールを使います。
-Google Chromeを開きます。  
+Google Chromeで新しいタブを開きます。  
 ![GoogleChrome_2](https://github.com/user-attachments/assets/677af5d8-c787-4c86-93e4-61cd2c9c1745)  
-デスクトップかスタートメニューかタスクバーにあるアイコンをクリックしてください。  
-Chromeの画面が開いたら、アドレスを入れるところにIPアドレスを入力します。  
+アドレスを入れるところにIPアドレスを入力します。  
 
 ![image](https://github.com/user-attachments/assets/a05fbbc3-e018-4060-8b19-10b0456cbe41)
 
