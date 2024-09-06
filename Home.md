@@ -90,26 +90,34 @@ Password欄に以下のパスワードを入力します。コピーアンドペ
 xilinx
 ```
 「Log in」ボタンをクリックすると、この画面になります。  
+
 ![image](https://github.com/user-attachments/assets/7bd9931a-10c3-4be4-8d54-22b6378074f6)
 
 `pynq-dpu`をクリックします。すると、この画面になります。  
-![image](https://github.com/user-attachments/assets/b9793e17-5021-48ee-91f5-88d47eebc624)
+
+![image](https://github.com/user-attachments/assets/e53d6c9f-813e-445d-ab34-c9846696de5b)
 
 `dpu_yolov3_camera.ipynb`をクリックします。この画面が開きます。  
+
 ![スクリーンショット 2024-09-04 134515](https://github.com/user-attachments/assets/631c886b-c383-4026-b993-224e9674eca8)
 
 灰色の背景（赤い矢印）にPythonという言語でソースコードが書いてあります。これをセルと呼びます。  
+
 ![image](https://github.com/user-attachments/assets/5c67a11d-5657-4085-9c27-52860cf27556)
+
 それ以外の文章はソースコードの説明が書いてあります。  
 セルをクリックすると枠が付きます。  
+
 ![スクリーンショット 2024-09-06 163523](https://github.com/user-attachments/assets/d77d694b-8888-4c38-bb57-14dc21ed5344)
 
 セルに枠が付いている状態で、Shiftを押しながらEnterボタンを押します。そのセルのソースコードが実行されます。枠は次のセルに移動しています。  
 実行中は`In[ ]`のところが`In[*]`という表示になります。  
+
 ![スクリーンショット 2024-09-06 165505](https://github.com/user-attachments/assets/a5287e5a-4f24-4049-b33f-053811027cc3)
 
 `In[*]`の間はキーボードやマウスやFPGAボードに触らずに待ってください。  
 実行が完了すると`In[*]`が`In[1]`になります。  
+
 ![スクリーンショット 2024-09-06 165730](https://github.com/user-attachments/assets/95b3efdb-3226-48f5-a8d7-46217721e945)
 
 `In[*]`が`In[1]`になってから、次のソースコードを実行します。必ず`In[*]`が数字になるまで待ってから次のソースコードを実行してください。  
@@ -136,15 +144,19 @@ xilinx
 モデルを切り替えることで、他の物を検出するようになります。  
 
 Google Chromeのpynq-dpuのタブを開きます。`dpu_yolov3_camera.ipynb`が動作中なので、アイコンが緑色になっています。   
+
 ![image](https://github.com/user-attachments/assets/e1a00fd2-3734-4ef2-a084-f99ea9a56448)
 
 `dpu_yolov3_camera.ipynb`のアイコンの左のチェックボックスをクリックしてチェックを入れます。  
+
 ![image](https://github.com/user-attachments/assets/b1a47b0c-ffe1-46da-9b14-9f15021a3002)
 
 `shutdown`をクリックします。すると、アイコンが緑から灰色になります。  
+
 ![image](https://github.com/user-attachments/assets/521f8307-90eb-4e2b-9004-3e9c95e1c772)
 
 `dpu_yolov3_camera_changeclasses.ipynb`をクリックします。以下のタブが新しく開きます。  
+
 ![スクリーンショット 2024-09-06 175725](https://github.com/user-attachments/assets/374513bf-0a02-487c-9980-082d185e31d3)
 
 このソースコードでは先程の`dpu_yolov3_camera.ipynb`のモデルを別のモデルに切り替えています。  
