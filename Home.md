@@ -5,7 +5,7 @@
 ## PYNQを使った画像推論
 まず、KV260とPC、カメラを画像のように接続します。この時、電源はまだ接続しないでください。  
 
-![image](https://github.com/user-attachments/assets/4315d51a-dd0d-445f-8199-ff070ad5cf67)
+![image](https://github.com/user-attachments/assets/cd09643b-d11b-499e-b3af-a0abc1f099a8)
 
 PCでMpbaXtermを起動します。  
 デスクトップか画面下のバーに以下のようなアイコンがあります。  
