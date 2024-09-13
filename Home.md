@@ -144,9 +144,9 @@ xilinx
 今までやってきたソースコードでは、人と車と自転車を検出していました。人や車や自転車を検出するモデルを使用しているからです。  
 モデルを切り替えることで、他の物を検出するようになります。  
 
-ソースコードを２か所修正します。
+ソースコードを２か所修正します。  
 
-１か所目：１つ目のセル
+１か所目：１つ目のセル  
 アンダーバーの箇所を以下のように修正します。  
 ![image](https://github.com/user-attachments/assets/3a02ae68-368b-4f65-98c9-19c98d573812)
 ```bash
@@ -154,7 +154,7 @@ tiny_classes_2
 ```
 ![image](https://github.com/user-attachments/assets/73fbaecb-7f41-4a5e-b16d-f81a42e9af62)
 
-２か所目：３つ目のセル
+２か所目：３つ目のセル  
 アンダーバーの箇所を以下のように修正します。
 ![image](https://github.com/user-attachments/assets/ab70898b-f6d1-4405-8580-5023604f69dc)
 ```bash
