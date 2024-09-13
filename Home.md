@@ -144,22 +144,24 @@ xilinx
 今までやってきたソースコードでは、人と車と自転車を検出していました。人や車や自転車を検出するモデルを使用しているからです。  
 モデルを切り替えることで、他の物を検出するようになります。  
 
-Google Chromeのpynq-dpuのタブを開きます。`dpu_yolov3_camera.ipynb`が動作中なので、アイコンが緑色になっています。   
+ソースコードを２か所修正します。
 
-![image](https://github.com/user-attachments/assets/e1a00fd2-3734-4ef2-a084-f99ea9a56448)
+１か所目：１つ目のセル
+アンダーバーの箇所を以下のように修正します。  
+![image](https://github.com/user-attachments/assets/3a02ae68-368b-4f65-98c9-19c98d573812)
+```bash
+tiny_classes_2
+```
+![image](https://github.com/user-attachments/assets/73fbaecb-7f41-4a5e-b16d-f81a42e9af62)
 
-`dpu_yolov3_camera.ipynb`のアイコンの左のチェックボックスをクリックしてチェックを入れます。  
+２か所目：３つ目のセル
+アンダーバーの箇所を以下のように修正します。
+![image](https://github.com/user-attachments/assets/ab70898b-f6d1-4405-8580-5023604f69dc)
+```bash
+yolov3-2
+```
+![image](https://github.com/user-attachments/assets/a9e805cf-7072-41b7-a185-70fd3e8f4ae2)
 
-![image](https://github.com/user-attachments/assets/b1a47b0c-ffe1-46da-9b14-9f15021a3002)
-
-`shutdown`をクリックします。すると、アイコンが緑から灰色になります。  
-
-![image](https://github.com/user-attachments/assets/521f8307-90eb-4e2b-9004-3e9c95e1c772)
-
-`dpu_yolov3_camera_changeclasses.ipynb`をクリックします。以下のタブが新しく開きます。  
-
-![スクリーンショット 2024-09-06 175725](https://github.com/user-attachments/assets/374513bf-0a02-487c-9980-082d185e31d3)
-
-このソースコードでは先程の`dpu_yolov3_camera.ipynb`のモデルを別のモデルに切り替えています。  
+この修正後のソースコードではYOLOV3モデルを別のモデルに切り替えています。  
 先程と同様に、セルを上から順番に実行してください。  
 最後のセルを実行するとカメラの映像が表示されますが、検出するものが変わっているはずです。身の回りの物を映してみてください。  
