@@ -146,6 +146,13 @@ xilinx
 今までやってきたソースコードでは、人と車と自転車を検出していました。人や車や自転車を検出するモデルを使用しているからです。  
 モデルを切り替えることで、他の物を検出するようになります。  
 
+Jupyter notebookをリスタートします。  
+ページの上の方にある、リスタートのアイコンをクリックします。
+![image](https://github.com/user-attachments/assets/10dd0317-ac9d-4bfa-b173-88bdc05a2082)
+
+すると、メッセージが出てくるので、`Restart`をクリックします。
+![image](https://github.com/user-attachments/assets/e97a4ddd-875e-4083-8748-85b39a8510c4)
+
 ソースコードを２か所修正します。  
 
 １か所目：１つ目のセル  
@@ -164,7 +171,7 @@ yolov3-2
 ```
 ![image](https://github.com/user-attachments/assets/a9e805cf-7072-41b7-a185-70fd3e8f4ae2)
 
-![image](https://github.com/user-attachments/assets/10dd0317-ac9d-4bfa-b173-88bdc05a2082)
+
 
 
 この修正後のソースコードではYOLOV3モデルを別のモデルに切り替えています。  
